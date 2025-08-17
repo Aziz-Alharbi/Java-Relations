@@ -3,7 +3,7 @@ package com.example.onetoone.Controller;
 
 import com.example.onetoone.Api.ApiResponse;
 import com.example.onetoone.DTO.AddressDTO;
-import com.example.onetoone.Service.Service.AddressService;
+import com.example.onetoone.Service.AddressService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;

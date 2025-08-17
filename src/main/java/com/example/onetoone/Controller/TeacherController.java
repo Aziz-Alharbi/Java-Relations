@@ -2,7 +2,7 @@ package com.example.onetoone.Controller;
 
 import com.example.onetoone.Api.ApiResponse;
 import com.example.onetoone.Model.Teacher;
-import com.example.onetoone.Service.Service.TeacherService;
+import com.example.onetoone.Service.TeacherService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;

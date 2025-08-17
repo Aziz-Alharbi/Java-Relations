@@ -1,9 +1,9 @@
-package com.example.onetoone.Service.Service;
+package com.example.onetoone.Service;
 
 
 import com.example.onetoone.Api.ApiException;
 import com.example.onetoone.Model.Teacher;
-import com.example.onetoone.Repository.Repository.TeacherRepository;
+import com.example.onetoone.Repository.TeacherRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 
@@ -24,7 +24,7 @@ public class TeacherService {
 
     public void updateTeacher(Integer id, Teacher teacher){
 
-        Teacher oldTeacher = teacherRepository.FindTeacherById(id);
+        Teacher oldTeacher = teacherRepository.findTeacherById(id);
         if(oldTeacher == null){
             throw new ApiException("Teacher not found !");
         }
@@ -34,7 +34,7 @@ public class TeacherService {
 
     public void deleteTeacher(Integer id){
 
-        Teacher teacher = teacherRepository.getById(id);
+        Teacher teacher = teacherRepository.findTeacherById(id);
 
         if(teacher == null){
             throw new ApiException("Teacher not found !");

@@ -1,4 +1,4 @@
-package com.example.onetoone.Repository.Repository;
+package com.example.onetoone.Repository;
 import com.example.onetoone.Model.Address;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;

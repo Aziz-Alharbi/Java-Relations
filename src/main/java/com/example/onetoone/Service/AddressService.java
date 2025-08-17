@@ -1,12 +1,12 @@
-package com.example.onetoone.Service.Service;
+package com.example.onetoone.Service;
 
 
 import com.example.onetoone.Api.ApiException;
 import com.example.onetoone.DTO.AddressDTO;
 import com.example.onetoone.Model.Teacher;
 import com.example.onetoone.Model.Address;
-import com.example.onetoone.Repository.Repository.TeacherRepository;
-import com.example.onetoone.Repository.Repository.AddressRepository;
+import com.example.onetoone.Repository.TeacherRepository;
+import com.example.onetoone.Repository.AddressRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 
@@ -25,7 +25,7 @@ public class AddressService {
 
     public void addAddress(AddressDTO addressDTO){
 
-        Teacher teacher = teacherRepository.FindTeacherById(addressDTO.getTeacher_id());
+        Teacher teacher = teacherRepository.findTeacherById(addressDTO.getTeacher_id());
 
         if (teacher == null){
             throw new ApiException("Address not found !");
@@ -49,7 +49,7 @@ public class AddressService {
     }
 
     public void deleteAddress(Integer id){
-        Address address = addressRepository.getById(id);
+        Address address = addressRepository.findAddressById(id);
 
         if(address == null){
             throw new ApiException("Address not found !");
