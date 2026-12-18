@@ -10,7 +10,7 @@ import org.springframework.web.bind.annotation.*;
 
 @RestController
 @RequiredArgsConstructor
-@RequestMapping("api/v1/customer")
+@RequestMapping({"/api/v1/teachers", "/api/v1/customer"})
 public class TeacherController {
 
     private final TeacherService customerService;
